@@ -1,33 +1,51 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,100:0ea5e9&height=100&section=header&text=Leticia%20Pinho&fontSize=34&fontColor=ffffff" width="100%" alt="Leticia Pinho"/>
+<img src="assets/banner.svg" width="100%" alt="Leticia Pinho"/>
 
 [GitHub](https://github.com/Lbpinho) · [leticiabuarquepinho@gmail.com](mailto:leticiabuarquepinho@gmail.com)
 
 </div>
 
-Analista de dados. SQL para consultar, Python com pandas e NumPy para tratar e analisar, estatística aplicada para interpretar. Também estudo cybersegurança, com laboratório em Kali. Ambiente principal: Linux Mint.
+## ✦ Sobre
 
-## Stack
+Analista de dados. SQL para consultar, Python para tratar e analisar, HTML e CSS quando o resultado precisa virar página.
 
-**Dados** — Python · pandas · NumPy · Matplotlib · Seaborn · scikit-learn · Jupyter  
-**SQL** — PostgreSQL · MySQL · SQLite  
-**Ambiente** — Linux Mint · Bash · Git · Docker · VS Code  
-**Estudando** — Kali · Wireshark · Nmap · Burp Suite  
+Interesse em cybersegurança: fundamentos de rede, laboratório com Kali e prática de CTF.
 
-## Estatísticas
+Ambiente: Linux Mint, VS Code e terminal.
+
+## ✦ Stack
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36" alt="HTML"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="CSS"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36" alt="SQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36" alt="Git"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36" alt="Linux"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="36" alt="VS Code"/>
+
+**Linguagens** — HTML · CSS · Python · SQL
+**Ferramentas** — Git · Linux · VS Code
+**Estudando** — redes · Kali · CTF
+
+## ✦ Projetos
+
+- **ordenar-arquivos** — CLI em Python, sem dependências, que lista, renumera e copia arquivos pelo último número do nome. 27 testes automatizados.
+- **estudos de SQL** — base de exemplo e consultas comentadas, de `SELECT` a `OVER (PARTITION BY ...)`.
+
+## ✦ GitHub
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Lbpinho&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=22c55e&amp;icon_color=0ea5e9&amp;text_color=c9d1d9&amp;rank_icon=github"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Lbpinho&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=16a34a&amp;icon_color=0284c7&amp;text_color=24292f&amp;rank_icon=github" alt="estatísticas"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Lbpinho&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=4fae86&amp;icon_color=7fb79a&amp;text_color=c9d1d9&amp;rank_icon=github"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Lbpinho&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=2f7a5b&amp;icon_color=2b6b52&amp;text_color=24292f&amp;rank_icon=github" alt="estatísticas"/>
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Lbpinho&amp;layout=donut&amp;langs_count=8&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=22c55e&amp;text_color=c9d1d9"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lbpinho&amp;layout=donut&amp;langs_count=8&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=16a34a&amp;text_color=24292f" alt="linguagens"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Lbpinho&amp;layout=donut&amp;langs_count=8&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=4fae86&amp;text_color=c9d1d9"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lbpinho&amp;layout=donut&amp;langs_count=8&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=2f7a5b&amp;text_color=24292f" alt="linguagens"/>
 </picture>
 
 </div>
 
-<sub>Percentual por bytes de código, só repositórios públicos. Atualiza a cada push.</sub>
+<sub>Percentual por bytes de código em repositórios públicos.</sub>
