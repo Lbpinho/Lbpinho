@@ -8,7 +8,7 @@
 
 ## ✦ Sobre
 
-Analista de dados. Desenvolvo projetos práticos em Python, MySQL e PostgreSQL, com estudos em banco de dados, visualização de informações e segurança da informação — transformando dados em informação que apoie decisão.
+Analista de dados. Desenvolvo projetos práticos em Python, SQL e PostgreSQL, com estudos em banco de dados, visualização de informações e segurança da informação — transformando dados em informação que apoie decisão.
 
 Quero evoluir na carreira contribuindo com clareza, organização e soluções orientadas a resultado. Segurança da informação é o segundo interesse.
 
