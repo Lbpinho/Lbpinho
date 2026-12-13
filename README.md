@@ -8,9 +8,9 @@
 
 ## ✦ Sobre
 
-Estudante de ADS com foco em análise de dados. Desenvolvo projetos práticos em Python, MySQL e PostgreSQL, e estudo banco de dados, visualização e segurança da informação — sempre com o objetivo de transformar dado bruto em informação que apoie decisão.
+Analista de dados. Desenvolvo projetos práticos em Python, MySQL e PostgreSQL, com estudos em banco de dados, visualização de informações e segurança da informação — transformando dados em informação que apoie decisão.
 
-Quero evoluir como analista de dados, contribuindo com clareza, organização e soluções orientadas a resultado. Cybersegurança é o segundo interesse: entender como a rede funciona e testar em laboratório com Kali.
+Quero evoluir na carreira contribuindo com clareza, organização e soluções orientadas a resultado. Segurança da informação é o segundo interesse.
 
 ## ✦ Stack
 
@@ -18,7 +18,7 @@ Quero evoluir como analista de dados, contribuindo com clareza, organização e 
 
 **Linguagens** — HTML · CSS · Python · SQL
 **Ferramentas** — Git · Linux · VS Code
-**Estudando** — redes · Kali · CTF
+**Estudando** — banco de dados · visualização · segurança da informação
 
 ## ✦ Projetos
 
