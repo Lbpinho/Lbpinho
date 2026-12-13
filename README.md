@@ -8,9 +8,9 @@
 
 ## ✦ Sobre
 
-Analista de dados. SQL para consultar, Python para tratar e analisar, HTML e CSS quando o resultado precisa virar página.
+Sou analista de dados e é nessa área que quero me aprofundar: SQL para consultar, Python para tratar e analisar, HTML e CSS quando o resultado precisa virar página.
 
-Interesse em cybersegurança: fundamentos de rede, laboratório com Kali e prática de CTF.
+Cybersegurança é o segundo interesse — entender como a rede funciona e testar em laboratório com Kali.
 
 Ambiente: Linux Mint, VS Code e terminal.
 
