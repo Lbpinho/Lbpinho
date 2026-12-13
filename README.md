@@ -8,11 +8,9 @@
 
 ## ✦ Sobre
 
-Sou analista de dados e é nessa área que quero me aprofundar: SQL para consultar, Python para tratar e analisar, HTML e CSS quando o resultado precisa virar página.
+Estudante de ADS com foco em análise de dados. Desenvolvo projetos práticos em Python, MySQL e PostgreSQL, e estudo banco de dados, visualização e segurança da informação — sempre com o objetivo de transformar dado bruto em informação que apoie decisão.
 
-Cybersegurança é o segundo interesse — entender como a rede funciona e testar em laboratório com Kali.
-
-Ambiente: Linux Mint, VS Code e terminal.
+Quero evoluir como analista de dados, contribuindo com clareza, organização e soluções orientadas a resultado. Cybersegurança é o segundo interesse: entender como a rede funciona e testar em laboratório com Kali.
 
 ## ✦ Stack
 
